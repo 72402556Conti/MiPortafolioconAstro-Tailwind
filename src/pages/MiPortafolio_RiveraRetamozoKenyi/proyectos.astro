@@ -1,0 +1,94 @@
+        ---
+        import Layout from '../../components/Layout.astro' if (import.meta.env.SSR) else '../components/Layout.astro';
+        import '../../styles/base.css';
+        import '../../styles/proyectos.css';
+        ---
+
+        <Layout>
+        <main class="page">
+        <!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Proyectos · Portafolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <!-- NAVBAR (inicio activo) -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-gradient shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">Mi Portafolio Personal</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="sobremi.html">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="experienciaprofesional.html">Experiencia Universitaria</a></li>
+          <li class="nav-item"><a class="nav-link" href="experienciadocente.html">Experiencia en Programacion</a></li>
+          <li class="nav-item"><a class="nav-link" href="proyectos.html">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="habilidades.html">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CONTENIDO -->
+ <main class="container py-5">
+  <h1 class="mb-4">Proyectos</h1>
+  <div class="row g-4">
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card h-100 shadow-sm">
+        <img src="img/Pro1.png" class="card-img-top" alt="Proyecto 1">
+        <div class="card-body">
+          <h5 class="card-title">Aplicación Movil de Delivery</h5>
+          <p class="card-text">Diseño de la aplicación movil para pedidos de todo tipo de comida seleccionada</p>
+          <a href="#" class="btn btn-primary btn-sm">Demo</a>
+          <a href="#" class="btn btn-outline-secondary btn-sm">Código</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card h-100 shadow-sm">
+        <img src="img/Pro2.png" class="card-img-top" alt="Proyecto 2">
+        <div class="card-body">
+          <h5 class="card-title">Asistente Virtual Universitario</h5>
+          <p class="card-text">Diseño de la aplicación que resuelve la mayoria de dudas universitarias</p>
+          <a href="#" class="btn btn-primary btn-sm">Demo</a>
+          <a href="#" class="btn btn-outline-secondary btn-sm">Código</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-12 col-sm-6 col-lg-4">
+      <div class="card h-100 shadow-sm">
+        <img src="img/slide3.jpg" class="card-img-top" alt="Proyecto 3">
+        <div class="card-body">
+          <h5 class="card-title">Pagina web de negocio de panaderia</h5>
+          <p class="card-text">Creación de una pagina web que esta relacionada a la panaderia/p>
+          <a href="#" class="btn btn-primary btn-sm">Demo</a>
+          <a href="#" class="btn btn-outline-secondary btn-sm">Código</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+
+  <!-- FOOTER -->
+  <footer class="footer-gradient text-white py-4">
+    <div class="container text-center">
+      <p class="mb-3">&copy; 2025 <strong>Kenyi Rivera</strong>. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/boots
+        </main>
+        </Layout>

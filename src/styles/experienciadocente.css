@@ -1,0 +1,208 @@
+/* Per-view styles migrated from original project */
+
+
+
+/* --- linked CSS --- */
+.timeline {
+    position: relative;
+    margin: 0 auto;
+    padding: 20px 0;
+    max-width: 800px;
+}
+  .timeline::before {
+    content: '';
+    position: absolute;
+    width: 4px;
+    background: linear-gradient(180deg, #0d6efd, #20c997, #6610f2);
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+.tl-item {
+    position: relative;
+    margin: 40px 0;
+    width: 50%;
+}
+  .tl-item.left { left: 0; }
+  .tl-item.right { left: 50%; }
+  
+  .tl-content {
+    position: relative;
+    border-radius: 12px;
+    animation: fadeInUp 1s ease;
+}
+  .tl-item.left .tl-content { margin-right: auto; }
+  .tl-item.right .tl-content { margin-left: auto; }
+  .tl-icon {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 768px) {
+    .timeline::before { left: 8px; }
+    .tl-item, .tl-item.left, .tl-item.right {
+      width: 100%;
+      padding-left: 40px;
+    }
+    .tl-icon { left: 0; transform: translateY(-50%); }
+}
+
+main {
+    background: linear-gradient(135deg, #f8f9fa, #e3f2fd);
+    border-radius: 15px;
+    padding: 2rem;
+}
+.profile-pic {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .profile-pic:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+.text-gradient {
+    background: linear-gradient(90deg, #0d6efd, #20c997);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+.fade-in { animation: fadeIn 1s ease-in; }
+.fade-in-left { animation: fadeInLeft 1s ease-in; }
+.fade-in-right { animation: fadeInRight 1s ease-in; }
+@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+@keyframes fadeInLeft { from {opacity:0; transform:translateX(-30px);} to {opacity:1; transform:translateX(0);} }
+@keyframes fadeInRight { from {opacity:0; transform:translateX(30px);} to {opacity:1; transform:translateX(0);} }
+.project-card {
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.project-card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.footer-gradient {
+    background: linear-gradient(90deg, #0d6efd, #6610f2, #20c997);
+    background-size: 300% 300%;
+    animation: gradientMove 10s ease infinite;
+}
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.social-link {
+    transition: transform 0.3s ease, color 0.3s ease, text-shadow 0.3s;
+}
+.social-link:hover {
+    transform: scale(1.2);
+    color: #ffc107;
+    text-shadow: 0 0 10px rgba(255,193,7,0.8);
+}
+
+.navbar-gradient {
+    background: linear-gradient(90deg, #0d6efd, #6610f2, #20c997);
+    background-size: 300% 300%;
+    animation: gradientMove 8s ease infinite;
+}
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.navbar-brand {
+    font-size: 1.3rem;
+    transition: transform 0.3s ease, color 0.3s;
+}
+.navbar-brand:hover {
+    transform: scale(1.05);
+    color: #ffc107 !important;
+}
+.nav-link {
+    position: relative;
+    color: #fff !important;
+    margin-left: 8px;
+    transition: color 0.3s ease;
+}
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0%;
+    height: 2px;
+    background: #ffc107;
+    transition: width 0.3s;
+}
+.nav-link:hover::after {
+    width: 100%;
+}
+.nav-link.active {
+    color: #ffc107 !important;
+    font-weight: bold;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #0d6efd, #20c997);
+    color: white;
+}
+.fade-in-left {
+    animation: fadeInLeft 1s ease-in;
+}
+.fade-in-right {
+    animation: fadeInRight 1s ease-in;
+}
+@keyframes fadeInLeft {
+    from { opacity: 0; transform: translateX(-30px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+@keyframes fadeInRight {
+    from { opacity: 0; transform: translateX(30px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+.btn-gradient {
+    background: linear-gradient(90deg, #0dcaf0, #0d6efd);
+    border: none;
+    color: white;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-gradient:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+/* Altura responsiva del carrusel */
+.carousel-h { height: 380px; }
+@media (max-width: 768px){ .carousel-h { height: 260px; } }
+
+/* Si tu imagen no llena, que recorte centrado */
+.object-fit-cover { object-fit: cover; }
+
+body {
+    background: linear-gradient(135deg, #f8f9fa, #e3f2fd);
+}
+
+.btn-success {
+    background: linear-gradient(90deg, #28a745, #20c997);
+    border: none;
+    transition: trasform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-success:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
